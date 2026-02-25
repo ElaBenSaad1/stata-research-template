@@ -1,0 +1,15 @@
+# Logs
+output/logs/
+*.log
+
+# Generated data
+data/interim/
+data/final/
+
+# Output exports
+output/exports/
+output/tables/
+output/figures/
+
+# Mac system files
+.DS_Store

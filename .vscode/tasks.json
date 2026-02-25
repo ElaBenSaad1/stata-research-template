@@ -1,0 +1,21 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Run Current Do File (fast)",
+        "type": "shell",
+        "command": "/Applications/Stata/StataBE.app/Contents/MacOS/StataBE",
+        "args": ["-b", "do", "${file}"],
+        "group": { "kind": "build", "isDefault": true }
+      },
+      {
+        "label": "Run Full Project (run_all.do)",
+        "type": "shell",
+        "command": "/Applications/Stata/StataBE.app/Contents/MacOS/StataBE",
+        "args": ["-b", "do", "run_all.do"]
+      }
+    ]
+  }
+
+//Quick test: open any .do → Cmd + Shift + B
+//Full pipeline: Cmd + Shift + P → “Run Task” → pick Run Full Project
